@@ -1,0 +1,5 @@
+{
+  "name": "Image Caption Generator",
+  "description": "An AI-powered application that takes an image as input and generates a descriptive caption in natural language using the Gemini API. Users can upload an image and receive a relevant caption almost instantly.",
+  "requestFramePermissions": []
+}
